@@ -75,7 +75,7 @@ It ends up that idea #1 makes all the difference. You have to combine the nodes 
 
 Timed experiments for 1 million insertions of random data [a-zA-Z0-9]{1, 60}
 
-![](https://imgur.com/QODi9yc)
+![](https://i.imgur.com/QODi9yc.png)
 
 A few notes about the table: 
 
