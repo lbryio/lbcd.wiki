@@ -99,7 +99,6 @@ Markers:
 | [getnetworkinfo](https://bitcoincore.org/en/doc/22.0.0/rpc/network/getnetworkinfo/)                               | x      | x      |
 | [getnodeaddresses](https://bitcoincore.org/en/doc/22.0.0/rpc/network/getnodeaddresses/)                           |        |        |
 | [getpeerinfo](https://bitcoincore.org/en/doc/22.0.0/rpc/network/getpeerinfo/)                                     | x      | x      | [#65](https://github.com/lbryio/lbcd/issues/65)
-
 | [listbanned](https://bitcoincore.org/en/doc/22.0.0/rpc/network/listbanned/)                                       |        |        |
 | [ping](https://bitcoincore.org/en/doc/22.0.0/rpc/network/ping/)                                                   | x      | x      |
 | [setban](https://bitcoincore.org/en/doc/22.0.0/rpc/network/setban/)                                               |        |        |
