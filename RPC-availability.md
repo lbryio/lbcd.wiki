@@ -149,7 +149,7 @@ Markers:
 | [backupwallet](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/backupwallet/)                                    |        | x      |
 | [bumpfee](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/bumpfee/)                                              |        |        |
 | [createwallet](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/createwallet/)                                    |        |        |
-| [dumpprivkey](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/dumpprivkey/)                                      |        | x      |
+| [dumpprivkey](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/dumpprivkey/)                                      | x      | x      |
 | [dumpwallet](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/dumpwallet/)                                        |        | x      |
 | [encryptwallet](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/encryptwallet/)                                  |        | x      |
 | [getaddressesbylabel](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/getaddressesbylabel/)                      |        |        |
