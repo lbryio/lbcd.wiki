@@ -173,7 +173,7 @@ Markers:
 | [keypoolrefill](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/keypoolrefill/)                                  | -      | -      | Won't support
 | [listaddressgroupings](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listaddressgroupings/)                    |        | x      |
 | [listlabels](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listlabels/)                                        |        |        |
-| [listlockunspent](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listlockunspent/)                              |        | x      |
+| [listlockunspent](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listlockunspent/)                              | x      | x      |
 | [listreceivedbyaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listreceivedbyaddress/)                  |        | x      |
 | [listreceivedbylabel](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listreceivedbylabel/)                      |        | x      |
 | [listsinceblock](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listsinceblock/)                                | x      | x      |
