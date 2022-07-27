@@ -141,6 +141,18 @@ Markers:
 
 ## Wallet
 
+### Accounts vs labels
+
+lbcwallet implement HD wallets related BIPs (39, 43, 44, 84) while bitcoin-core only implements BIP-39.
+So lbcwallet provides the "account" concept, which maps to the account in BIP 44 *hdpath* (m/purpose'/coin'/account'/branch/index).
+This is a good design feature.
+
+On the other hand, lbcwallet doesn't implement transaction label, and address label.
+In those RPC that leverage either of these labels, lbcwallet use account to mimic it.
+This doesn't work in all cases though.
+
+We should implement both labels, and restore the "label" semantic in those RPC for compatibility. 
+
 | Method                                                                                                            | Server | Client | Notes or Issues
 |-------------------------------------------------------------------------------------------------------------------|--------|--------|----------------
 | [abandontransaction](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/abandontransaction/)                        |        |        |
@@ -177,7 +189,7 @@ Markers:
 | [listreceivedbyaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listreceivedbyaddress/)                  |        | x      |
 | [listreceivedbylabel](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listreceivedbylabel/)                      |        | x      |
 | [listsinceblock](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listsinceblock/)                                | x      | x      |
-| [listtransactions](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listtransactions/)                            | x      | x      |
+| [listtransactions](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listtransactions/)                            | *      | x      | labels / accounts issue
 | [listunspent](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listunspent/)                                      | *      | x      | [#61](https://github.com/lbryio/lbcd/issues/61)
 | [listwalletdir](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listwalletdir/)                                  |        |        |
 | [listwallets](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listwallets/)                                      |        |        |
