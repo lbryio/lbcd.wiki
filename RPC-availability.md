@@ -30,7 +30,7 @@ Markers:
 | Method                                                                                                            | Server | Client | Notes or Issues
 |-------------------------------------------------------------------------------------------------------------------|--------|--------|----------------
 | [getbestblockhash](https://bitcoincore.org/en/doc/22.0.0/rpc/blockchain/getbestblockhash/)                        | x      | x      |
-| [getblock](https://bitcoincore.org/en/doc/22.0.0/rpc/blockchain/getblock/)                                        | *      | x      | [#52](https://github.com/lbryio/lbcd/issues/52)
+| [getblock](https://bitcoincore.org/en/doc/22.0.0/rpc/blockchain/getblock/)                                        | x      | x      | [~#52~](https://github.com/lbryio/lbcd/issues/52)
 | [getblockchaininfo](https://bitcoincore.org/en/doc/22.0.0/rpc/blockchain/getblockchaininfo/)                      | x      | x      |
 | [getblockcount](https://bitcoincore.org/en/doc/22.0.0/rpc/blockchain/getblockcount/)                              | x      | x      |
 | [getblockfilter](https://bitcoincore.org/en/doc/22.0.0/rpc/blockchain/getblockfilter/)                            |        |        |
