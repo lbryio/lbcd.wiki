@@ -187,6 +187,7 @@ We should implement both labels, and restore the "label" semantic in those RPC f
 | [listlabels](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listlabels/)                                        |        |        |
 | [listlockunspent](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listlockunspent/)                              | x      | x      |
 | [listreceivedbyaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listreceivedbyaddress/)                  | x      | x      |
+| listreceivedbyaccount(lbcwallet extension)                                                                        | x      | x      |
 | [listreceivedbylabel](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listreceivedbylabel/)                      |        | x      |
 | [listsinceblock](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listsinceblock/)                                | x      | x      |
 | [listtransactions](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/listtransactions/)                            | *      | x      | labels / accounts issue
