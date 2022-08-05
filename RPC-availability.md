@@ -171,6 +171,7 @@ We should implement both labels, and restore the "label" semantic in those RPC f
 | [getnewaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/getnewaddress/)                                  | x      | x      |
 | [getrawchangeaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/getrawchangeaddress/)                      | x      | x      |
 | [getreceivedbyaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/getreceivedbyaddress/)                    | x      | x      |
+| getreceivedbyaccount(lbcwallet extension)                                                                         | x      | x      |
 | [getreceivedbylabel](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/getreceivedbylabel/)                        |        |        |
 | [gettransaction](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/gettransaction/)                                | x      | x      |
 | [getunconfirmedbalance](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/getunconfirmedbalance/)                  |        | x      | Only supported via websocket
