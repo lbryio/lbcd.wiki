@@ -202,7 +202,7 @@ We should implement both labels, and restore the "label" semantic in those RPC f
 | [send](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/send/)                                                    |        |        |
 | sendfrom (lbcwallet extension)                                                                                    | x      | x      |
 | [sendmany](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/sendmany/)                                            | *      | x      |
-| [sendtoaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/sendtoaddress/)                                  | *      | x      | Only works with "default account". If you're sending from non-default account, use `sendfrom` instead.
+| [sendtoaddress](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/sendtoaddress/)                                  | x      | x      |
 | [sethdseed](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/sethdseed/)                                          |        |        |
 | [setlabel](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/setlabel/)                                            |        |        |
 | [settxfee](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/settxfee/)                                            | *      | x      | Currently mocked with a no-op handler.
