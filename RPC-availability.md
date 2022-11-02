@@ -112,7 +112,7 @@ Markers:
 | [combinerawtransaction](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/combinerawtransaction/)         |        |        |
 | [converttopsbt](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/converttopsbt/)                         |        |        |
 | [createpsbt](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/createpsbt/)                               |        |        |
-| [createrawtransaction](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/createrawtransaction/)           | *      | x      | [#35](https://github.com/lbryio/lbcd/issues/35)
+| [createrawtransaction](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/createrawtransaction/)           | x      | x      | [~#35~](https://github.com/lbryio/lbcd/issues/35)
 | [decodepsbt](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/decodepsbt/)                               |        |        |
 | [decoderawtransaction](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/decoderawtransaction/)           | x      | x      |
 | [decodescript](https://bitcoincore.org/en/doc/22.0.0/rpc/rawtransactions/decodescript/)                           | x      | x      |
