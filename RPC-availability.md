@@ -198,7 +198,7 @@ We should implement both labels, and restore the "label" semantic in those RPC f
 | [lockunspent](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/lockunspent/)                                      | x      | x      |
 | [psbtbumpfee](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/psbtbumpfee/)                                      |        |        |
 | [removeprunedfunds](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/removeprunedfunds/)                          |        |        |
-| [rescanblockchain](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/rescanblockchain/)                            |        |        |
+| [rescanblockchain](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/rescanblockchain/)                            | x      | x      |
 | [send](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/send/)                                                    |        |        |
 | sendfrom (lbcwallet extension)                                                                                    | x      | x      |
 | [sendmany](https://bitcoincore.org/en/doc/22.0.0/rpc/wallet/sendmany/)                                            | *      | x      |
